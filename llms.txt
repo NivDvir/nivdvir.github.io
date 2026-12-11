@@ -25,3 +25,7 @@ The six laws quoted in this article are reproduced verbatim from the constitutio
 ## Also published at
 
 - [dev.to](https://dev.to/nivdvir/inter-cc-project-communication-ef8): same text, canonical points to https://nivdvir.github.io/.
+
+## Also on this site
+
+- [Treespeak 1.0: your repository, drawn as a tree you can learn](https://nivdvir.github.io/treespeak/): Treespeak draws a git repository as a plant: directories are branches, files are leaves with their technology's icon, and git state is drawn around each leaf. The layout holds still so you can learn it. By Niv Dvir, published 2026-12-11.

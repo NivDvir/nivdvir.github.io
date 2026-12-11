@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Treespeak 1.0: your repository, drawn as a tree you can learn</title>
+<meta name="description" content="Treespeak draws a git repository as a plant: directories are branches, files are leaves with their technology's icon, and git state is drawn around each leaf. The layout holds still so you can learn it.">
+<link rel="canonical" href="https://nivdvir.github.io/treespeak/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="Niv Dvir">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Treespeak 1.0: your repository, drawn as a tree you can learn">
+<meta property="og:description" content="Treespeak draws a git repository as a plant: directories are branches, files are leaves with their technology's icon, and git state is drawn around each leaf. The layout holds still so you can learn it.">
+<meta property="og:url" content="https://nivdvir.github.io/treespeak/">
+<meta property="og:image" content="https://nivdvir.github.io/treespeak/figures/flask.png">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="1520">
+<meta property="og:site_name" content="Niv Dvir">
+<meta property="article:published_time" content="2026-12-11">
+<meta property="article:author" content="https://github.com/NivDvir">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Treespeak 1.0: your repository, drawn as a tree you can learn">
+<meta name="twitter:description" content="Treespeak draws a git repository as a plant: directories are branches, files are leaves with their technology's icon, and git state is drawn around each leaf. The layout holds still so you can learn it.">
+<meta name="twitter:image" content="https://nivdvir.github.io/treespeak/figures/flask.png">
+<style>
+:root {
+  --bg: #faf9f7;
+  --fg: #1b1b18;
+  --muted: #6b665f;
+  --accent: #a3401f;
+  --border: #e4e0d8;
+  --code-bg: #efece4;
+  --figure-bg: #f2efe8;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #171613;
+    --fg: #ece8df;
+    --muted: #a39d90;
+    --accent: #e08a56;
+    --border: #34322c;
+    --code-bg: #232019;
+    --figure-bg: #201e18;
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #171613;
+  --fg: #ece8df;
+  --muted: #a39d90;
+  --accent: #e08a56;
+  --border: #34322c;
+  --code-bg: #232019;
+  --figure-bg: #201e18;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+    Arial, sans-serif;
+  line-height: 1.65;
+  font-size: 1.08rem;
+  padding: 2.5rem 1.25rem 5rem;
+}
+
+.page {
+  max-width: 34rem;
+  margin: 0 auto;
+}
+
+header.masthead {
+  margin-bottom: 2.5rem;
+}
+
+h1 {
+  font-size: 2rem;
+  line-height: 1.25;
+  margin: 0 0 0.75rem;
+  letter-spacing: -0.01em;
+}
+
+.byline {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.byline .sep {
+  margin: 0 0.5em;
+}
+
+h2 {
+  font-size: 1.45rem;
+  margin: 2.75rem 0 1rem;
+  line-height: 1.3;
+  border-top: 1px solid var(--border);
+  padding-top: 1.75rem;
+}
+
+.page > h2:first-of-type {
+  border-top: none;
+  padding-top: 0;
+}
+
+h3 {
+  font-size: 1.15rem;
+  margin: 2rem 0 0.75rem;
+  color: var(--accent);
+}
+
+p {
+  margin: 0 0 1.25rem;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+code {
+  background: var(--code-bg);
+  padding: 0.15em 0.4em;
+  border-radius: 0.3em;
+  font-size: 0.9em;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+pre {
+  background: var(--code-bg);
+  border-radius: 0.4em;
+  padding: 0.8rem 1rem;
+  margin: 0 0 1.5rem;
+  overflow-x: auto;
+  line-height: 1.6;
+}
+
+pre code {
+  background: none;
+  padding: 0;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 2.5rem 0;
+}
+
+ol {
+  padding-left: 1.4rem;
+  margin: 0 0 1.25rem;
+}
+
+ol li {
+  margin-bottom: 0.75rem;
+}
+
+figure {
+  margin: 2rem calc(-1 * (min(100vw, 46rem) - 34rem) / 2) 2rem;
+  max-width: 46rem;
+  margin-left: auto;
+  margin-right: auto;
+  width: min(100%, 46rem);
+}
+
+figure img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.4em;
+  background: var(--figure-bg);
+  border: 1px solid var(--border);
+}
+
+blockquote {
+  margin: 1.9rem 0;
+  padding: 0.15rem 0 0.15rem 1.4rem;
+  border-left: 3px solid var(--accent);
+  font-style: italic;
+  color: var(--fg);
+}
+
+blockquote p {
+  margin: 0;
+}
+
+blockquote strong {
+  font-style: italic;
+}
+
+figure.quote {
+  margin: 1.9rem 0;
+  width: auto;
+  max-width: none;
+  transform: none;
+}
+
+figure.quote blockquote {
+  margin: 0;
+}
+
+figure.quote figcaption {
+  text-align: left;
+  font-size: 0.82rem;
+  padding-left: calc(1.4rem + 3px);
+  margin-top: 0.45rem;
+}
+
+figure.quote cite {
+  font-style: normal;
+}
+
+ul {
+  margin: 1.4rem 0;
+  padding-left: 1.35rem;
+}
+
+ul li {
+  margin: 0.5rem 0;
+  padding-left: 0.2rem;
+}
+
+figcaption {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-top: 0.6rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  margin: 0 0 1.5rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+
+th, td {
+  text-align: left;
+  padding: 0.55em 0.7em;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+
+th {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+strong {
+  font-weight: 650;
+}
+
+em {
+  font-style: italic;
+}
+
+@media (min-width: 900px) {
+  figure {
+    width: min(120%, 46rem);
+    margin-left: 50%;
+    transform: translateX(-50%);
+  }
+}
+</style>
+</head>
+<body>
+<div class="page">
+<header class="masthead">
+<h1>Treespeak 1.0: your repository, drawn as a tree you can learn</h1>
+<p class="byline">Niv Dvir<span class="sep">&middot;</span>11 December 2026</p>
+</header>
+<p>Since I started working with AI, I feel a distance from my own code. The code is fine. What is missing is the felt sense of where things are and what shape the whole thing has. I used to build that sense by reading every line. Now code arrives faster than I can read it.</p>
+
+<p>Treespeak is my answer. It draws a git repository as a plant, and 1.0 is out today.</p>
+
+<figure>
+  <img src="figures/flask.png" alt="Flask drawn by Treespeak: a blue Python trunk, a limb per directory, each file a leaf with its technology&#x27;s icon at the base" loading="lazy">
+  <figcaption>Flask, drawn by Treespeak. Outlined leaves changed since June 2025.</figcaption>
+</figure>
+
+<h2>What you see</h2>
+
+<p>Directories are branches. Files are leaves, sized by the lines written in them.</p>
+
+<p>Each leaf is half desktop icon, half leaf. Its base is the technology's own tablet: Angular's red shield with the white A, TypeScript's blue TS, Python's blue and yellow. The rest sweeps to a leaf tip. You already know these marks, so you can read a limb's technology without a legend.</p>
+
+<p>Git state sits around the leaf, not on it: green for added, amber for modified, blue for moved, and a dashed red skeleton for a deleted file. Sap lines in the same colours run along the bark from the trunk to every shoot that changed. You can trace a day's work from the root.</p>
+
+<p>A test file has a serrated edge. An interface has a blueprint lower half. One ring marks a file that has grown too long or changes too often.</p>
+
+<p>Colour follows change. An untouched leaf is matte. Source keeps most of its colour, a test less, prose and config least. A leaf that changed keeps its full colour, so today's work stands out against a quiet tree.</p>
+
+<h2>It holds still</h2>
+
+<p>A picture you look at every day has to stay where it was, or you can never learn it. So the layout is built not to move. Across six test repositories, one new file moves between 0% and 10.8% of the leaves by more than two pixels, and no limb turns.</p>
+
+<h2>A picture to live with</h2>
+
+<p>Treespeak is a background for the windows that are already open: a file list, an editor, a terminal, a pull request. It is not a destination of its own.</p>
+
+<figure>
+  <img src="figures/lineup.png" alt="Six application windows in a row, each holding the tree of a different repository in a different technology: Python, Ruby, TypeScript, Go, JavaScript and Rust" loading="lazy">
+  <figcaption>The windows are drawn for this post. The tree in each is the real drawing of the repository named in it. The changes shown in three of them are made up for the picture. The comment on a pull request works today, through the GitHub Action. The other windows show what the embed mode is for.</figcaption>
+</figure>
+
+<p>It is part backdrop, part map. The aim is to know the structure of my code the way I know a room. I want to feel where a change went, and how far it reaches, before I read a diff. I want to notice when the structure stops making sense. For a team, the same picture makes the effort that went into the code close to something you can see. That is the aim. I have not measured it yet.</p>
+
+<h2>Where it runs</h2>
+
+<ul>
+  <li><strong>Claude Code plugin.</strong> A skill plus an MCP server. Claude can open the live viewer, ask for compact facts (fat files, thin or fat directories, hotspots, growth since a branch, a tag or a date) and export a PNG.</li>
+  <li><strong>Plain Python.</strong> <code>pip install treespeak</code>, or <code>uvx treespeak --repo &lt;path&gt;</code>. Standard library and git only.</li>
+  <li><strong>GitHub Action.</strong> It posts the tree on every pull request and marks what the pull request touched.</li>
+  <li><strong>PNG export.</strong> One command, or one button on the page.</li>
+  <li><strong>Embed.</strong> A bare, transparent mode that sits under another interface, such as a file list. It is how the windows above were made.</li>
+</ul>
+
+<pre><code>claude plugin marketplace add NivDvir/treespeak
+claude plugin install treespeak@treespeak-marketplace</code></pre>
+
+<h2>What it is not</h2>
+
+<p>It is not a replacement for reading code, and it does not answer precise questions faster than a file list does. It is an overview you live with. Windows support is written from the documentation and has not been run on a Windows machine yet.</p>
+
+<p>The design record is public. <code>docs/design-record.md</code> in the repository holds the measurements behind the drawing, including the ideas that failed.</p>
+
+<p>Treespeak is free for noncommercial use under the PolyForm Noncommercial License. For commercial use, ask me.</p>
+
+<p>The name comes from a line of Elon Musk's:</p>
+
+<figure class="quote">
+  <blockquote><p>“If the AI can communicate at terabits per second, and you’re communicating at bits per second, it’s like talking to a tree.”</p></blockquote>
+  <figcaption>Elon Musk, <cite><a href="https://lexfridman.com/elon-musk-and-neuralink-team-transcript/">Lex Fridman Podcast #438</a></cite>, 2 August 2024</figcaption>
+</figure>
+
+<p>In his line, the human is the tree. Treespeak is the human's side of that conversation: a picture read at human speed. (Musk has nothing to do with this project.)</p>
+
+<p>Repository: <a href="https://github.com/NivDvir/treespeak">https://github.com/NivDvir/treespeak</a></p>
+</div>
+</body>
+</html>
