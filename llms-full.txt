@@ -2,11 +2,11 @@
 
 If you want your projects to work together, someone has to keep their records honest. No runtime does it. Six rules, and the owner of each project does the collecting.
 
-By Niv Dvir — https://nivdvir.github.io/ — published 2026-09-08, revised 2026-09-11.
+By Niv Dvir — https://nivdvir.github.io/garbage-collector/ — published 2026-09-08, revised 2026-09-11.
 
 ---
 
-![Painting of trees of different species sharing one glowing golden root network in open grassland, with birds carrying threads of script flying between the canopies under a partly clouded sky.](figures/Cover.png)
+![Painting of trees of different species sharing one glowing golden root network in open grassland, with birds carrying threads of script flying between the canopies under a partly clouded sky.](https://nivdvir.github.io/figures/Cover.png)
 
 *Different species, the same marks. Separate trees, one soil, and the birds carrying what crosses between them.*
 
@@ -32,13 +32,13 @@ Two kinds of edge exist. Inside a trunk, head to sub-head: commands down, answer
 
 Containment shows ownership but does not prove it. A file can sit in one tree and belong to another's domain. A scheduled job belongs to the domain it serves. Where the layout and the record disagree, the record decides. A contested entry stays contested until the dispatcher or the human rules, and a project that settles its own contested entry has ruled in its own favour.
 
-![Diagram of project A probing project B: a red blocked line trying to read B’s directory, which sits inside a solid guarded boundary, next to two green successful paths reaching B’s GitHub repo and public status inside a larger dashed boundary the permission system cannot see.](figures/Main.png)
+![Diagram of project A probing project B: a red blocked line trying to read B’s directory, which sits inside a solid guarded boundary, next to two green successful paths reaching B’s GitHub repo and public status inside a larger dashed boundary the permission system cannot see.](https://nivdvir.github.io/figures/Main.png)
 
 *The permission system can see the solid line. The domain is the dashed one.*
 
 One entity sits above the trees. The dispatcher owns the working method and no content, serves every project, commands none, and insists on correct conduct. Gaps between projects end there: a contradiction that will not dissolve, an owner nobody can reach, a remit nobody recorded. A ruling inside a tree does not. With three CC-projects you hold that role yourself.
 
-![Diagram of three CC-project folders side by side. Inside the first, black arrows run down from its head to a sub-project and back up, with the labels commands and answers to. Between the separate folders, teal arrows carry the label asks, cannot command. A dashed box below holds the dispatcher.](figures/Structure.png)
+![Diagram of three CC-project folders side by side. Inside the first, black arrows run down from its head to a sub-project and back up, with the labels commands and answers to. Between the separate folders, teal arrows carry the label asks, cannot command. A dashed box below holds the dispatcher.](https://nivdvir.github.io/figures/Structure.png)
 
 *Two kinds of edge, and only two: commands down inside a trunk, asks across between them.*
 
@@ -71,7 +71,7 @@ Going stale is the small problem. The large one is the owner hearing their own r
 
 The figure shows the shape of it: two projects disagreed about where a third one lived, both held snapshots, and naming the kinds settled it. What the laws do not yet do is notify. Nothing told those projects the path had moved, and a rule that dissolves the contradiction after the fact leaves room for one that announces the change before it.
 
-![Two-panel diagram. Left, headed What it looks like: head A's record says the project lives at tilde slash old-name, head B's says new-name, with a red band between them reading contradiction, one of them must be wrong. Right, headed What it is: the same two lines tagged SNAPSHOT and FACT, with a green band reading no contradiction.](figures/Records.png)
+![Two-panel diagram. Left, headed What it looks like: head A's record says the project lives at tilde slash old-name, head B's says new-name, with a red band between them reading contradiction, one of them must be wrong. Right, headed What it is: the same two lines tagged SNAPSHOT and FACT, with a green band reading no contradiction.](https://nivdvir.github.io/figures/Records.png)
 
 *One is a snapshot, the other the owner's live fact.*
 
@@ -82,7 +82,7 @@ The figure shows the shape of it: two projects disagreed about where a third one
 
 Skipping the middle costs. A node that holds two commitments, each visible to only one of its children, is the only one placed to see that they conflict.
 
-![A request path diagram. An initiator box on the left points into a target CC-project: the head, marked may amend, constrain, refuse, then one hop down to an intermediate level that adapts it, then one hop down to the owner of the content, who answers. A dashed line climbs back up, annotated at every hop, and a single consolidated reply returns to the initiator from the head only.](figures/Path.png)
+![A request path diagram. An initiator box on the left points into a target CC-project: the head, marked may amend, constrain, refuse, then one hop down to an intermediate level that adapts it, then one hop down to the owner of the content, who answers. A dashed line climbs back up, annotated at every hop, and a single consolidated reply returns to the initiator from the head only.](https://nivdvir.github.io/figures/Path.png)
 
 *Every node on the path may amend or refuse the request. The answer climbs back annotated.*
 
@@ -100,7 +100,7 @@ This is the confused deputy, arriving as a polite message from a peer. The law m
 > **The check precedes the act, always: a ruling that arrives after delivery is damage control.**  
 > Then gate every action by its consequence. Reversible, inside your own domain: proceed (GREEN / AMBER). Reversible, inside another’s domain: its owner decides. Irreversible, outbound, money, credentials, deletion, in whoever’s domain: the human, never automatic (RED). A recorded ruling outranks this ladder wherever it is stricter, and a standing gate binds even inside your own domain. And where an intervention risks real harm to a domain and rational weighing gives no sharp answer, the question returns to the human. Ordinary cross-project gaps are not that: they go to the dispatcher’s queue, not to the human’s desk. Operational tests: reversible means the same actor can restore the prior state, at the same tier, with no residue. Outbound means it reaches any party other than the human. Real harm means severe enough that the human would have preferred the act avoided or undone. GREEN, AMBER and RED are the official names of these rungs; satellite files that speak tier language are speaking this law.
 
-![Three stacked rungs of a consequence ladder. Top, red: to the human, tagged RED, for anything irreversible or outbound. Middle, grey: its owner decides, for a reversible action inside another head’s domain. Bottom, green: proceed, tagged GREEN slash AMBER, for a reversible action inside your own. A dashed box above says a recorded ruling outranks every rung. A dashed box below says an ordinary cross-project gap goes to the dispatcher’s queue, not the human’s desk.](figures/Ladder.png)
+![Three stacked rungs of a consequence ladder. Top, red: to the human, tagged RED, for anything irreversible or outbound. Middle, grey: its owner decides, for a reversible action inside another head’s domain. Bottom, green: proceed, tagged GREEN slash AMBER, for a reversible action inside your own. A dashed box above says a recorded ruling outranks every rung. A dashed box below says an ordinary cross-project gap goes to the dispatcher’s queue, not the human’s desk.](https://nivdvir.github.io/figures/Ladder.png)
 
 *Every action lands on one rung. A recorded ruling outranks the ladder wherever it is stricter.*
 

@@ -1,31 +1,31 @@
-# A Garbage-Collector Layer Between Claude Code Projects
+# Niv Dvir
 
-> A Claude Code project works from a picture of your code that quietly stops being true. Six rules keep the managing files honest with the content they manage, and the owner of each project does the collecting.
+> Niv Dvir builds on-device machine learning for the Mac, tools for working with AI on code, and a way to see music, and writes up what breaks along the way.
 
-By Niv Dvir. Published 2026-09-08, last revised 2026-09-11. About 3,709 words.
+Home page: https://nivdvir.github.io/. Contact: dvirniv@gmail.com.
 
-The six laws quoted in this article are reproduced verbatim from the constitution the projects actually run on, not paraphrased.
+## On this site
 
-## The article
+- [A Garbage-Collector Layer Between Claude Code Projects](https://nivdvir.github.io/garbage-collector/): A Claude Code project works from a picture of your code that quietly stops being true. Six rules keep the managing files honest with the content they manage, and the owner of each project does the collecting. Published 2026-09-08, last revised 2026-09-11. About 3,709 words. The six laws are reproduced verbatim from the constitution the projects actually run on.
+- [The same article as plain markdown](https://nivdvir.github.io/llms-full.txt): the article without site chrome.
+- [Treespeak 1.0: your repository, drawn as a tree you can learn](https://nivdvir.github.io/treespeak/): Treespeak draws a git repository as a plant: directories are branches, files are leaves with their technology's icon, and git state is drawn around each leaf. The layout holds still so you can learn it. Published 2026-12-11.
 
-- [A Garbage-Collector Layer Between Claude Code Projects](https://nivdvir.github.io/): If you want your projects to work together, someone has to keep their records honest. No runtime does it. Six rules, and the owner of each project does the collecting..
-- [Full text as plain markdown](https://nivdvir.github.io/llms-full.txt): the same article without site chrome.
+## On-device machine learning
 
-## What it covers
+- [getreticle](https://getreticle.com): finds and marks what you name, on any screen, on-device. The same site sells an accessibility check for websites. Contact: niv@getreticle.com.
+- [Merged changes in mlx-swift-lm](https://github.com/ml-explore/mlx-swift-lm/pulls?q=is%3Apr+author%3ANivDvir+is%3Amerged): nine pull requests merged between May and October 2026, mostly Qwen2.5-VL correctness and prefill and cache reuse.
+- [GroundingKit](https://github.com/NivDvir/screen-overlay-toolkit): a macOS overlay that reads the visible screen with Qwen2.5-VL on MLX and Apple Vision OCR. Also as an [MCP server](https://github.com/NivDvir/groundingkit-mcp) and an [Osaurus plugin](https://github.com/NivDvir/groundingkit-osaurus).
 
-- The shape: a forest of projects
-- The six laws
-- One request, end to end
-- What it costs, and what it does not do yet
-- Test your rules like code
-- Where the ideas come from
-- What transfers
-- Reading, most useful first
+## Working with Claude Code
+
+- [Treespeak repository](https://github.com/NivDvir/treespeak): the viewer, the Claude Code plugin and the GitHub Action. `pip install treespeak`.
+- [cc-interproject](https://github.com/NivDvir/cc-interproject): installer that applies the six-law setup for running several Claude Code projects on one machine.
+
+## Seeing sound
+
+- [The Wellspring](https://synesthesia-labeler.onrender.com): watch cochlear spiral visualizations of music and rate how well each one captures it.
+- [YouTube channel](https://www.youtube.com/@NivDvir-ND): the cochlear spiral videos.
 
 ## Also published at
 
-- [dev.to](https://dev.to/nivdvir/inter-cc-project-communication-ef8): same text, canonical points to https://nivdvir.github.io/.
-
-## Also on this site
-
-- [Treespeak 1.0: your repository, drawn as a tree you can learn](https://nivdvir.github.io/treespeak/): Treespeak draws a git repository as a plant: directories are branches, files are leaves with their technology's icon, and git state is drawn around each leaf. The layout holds still so you can learn it. By Niv Dvir, published 2026-12-11.
+- [dev.to/nivdvir](https://dev.to/nivdvir): all articles, including the ones that are not on this site.
